@@ -1,0 +1,29 @@
+[project]
+name = "github-profile-analyzer"
+version = "0.1.0"
+description = "A REST API service to analyze GitHub profiles using FastAPI and PostgreSQL."
+authors = [
+    {name = "User", email = "user@example.com"},
+]
+dependencies = [
+    "fastapi>=0.100.0",
+    "uvicorn[standard]>=0.20.0",
+    "sqlmodel>=0.0.8",
+    "asyncpg>=0.27.0",
+    "httpx>=0.24.0",
+    "python-dotenv>=1.0.0",
+    "alembic>=1.11.0",
+    "pydantic-settings>=2.0.0"
+]
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
